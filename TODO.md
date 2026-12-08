@@ -78,6 +78,7 @@ false`, 401, 422, or a redirect to "forgotten credentials": all are
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): no logo: https://www.tranetechnologies.com/en/index/terms-of-use.html (linked from tranehome.com) says nothing grants a licence or right to use any trademark, logo or service mark; owner Trane Technologies, its subsidiaries and affiliates read there; Nexia/American Standard owners not separately read.
 - **The fan list carries min 0 and max 0** (2026-11-03): Gladys stores
   `min`/`max` as not null for every feature, text/select included (HTTP 422
   and the whole device refused otherwise; the SDK fake Gladys does not check

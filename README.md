@@ -108,3 +108,5 @@ the multi-arch image to GHCR and publishes the GitHub Release.
 ## License
 
 Apache-2.0.
+
+Nexia, Trane Home, Trane, American Standard and American Standard Home, and their logos, are trademarks of Trane Technologies, its subsidiaries and affiliates, or of their respective owners. This integration is unofficial and is not affiliated with, endorsed or sponsored by Trane Technologies.

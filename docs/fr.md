@@ -124,3 +124,5 @@ la marque et de l’e-mail, jamais le mot de passe). Si `/data` n’est pas
 inscriptible, cet identifiant change à chaque redémarrage, et le compte peut
 lister un « téléphone » de plus à chaque fois (supprimables dans
 l’application).
+
+Nexia, Trane Home, Trane, American Standard et American Standard Home, ainsi que leurs logos, sont des marques de Trane Technologies, de ses filiales et sociétés affiliées, ou de leurs titulaires respectifs. Cette intégration est non officielle, sans lien avec Trane Technologies ni approuvée par Trane Technologies.
