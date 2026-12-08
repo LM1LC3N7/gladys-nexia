@@ -1,6 +1,6 @@
 {
   "name": "gladys-nexia",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "private": true,
   "description": "Gladys Assistant external integration for Trane Nexia, Trane Home and American Standard Home (Asair) thermostats through their cloud: zones, temperatures, humidity, setpoints, modes, fan. Unofficial, not affiliated with Trane Technologies.",
   "type": "module",
